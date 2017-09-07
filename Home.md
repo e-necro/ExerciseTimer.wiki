@@ -1,2 +1,2 @@
 Just timer for this sport methodic:
-![](https://yadi.sk/i/dkvdLGPQ3Mh4be)
+![met](https://pp.userapi.com/c543101/v543101265/6012/MnisW_5h_f8.jpg)
